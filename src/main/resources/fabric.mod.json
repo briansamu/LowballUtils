@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "lowballutils",
+  "version": "${version}",
+  "name": "LowballUtils",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/lowballutils/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.sunexmc.lowballutils.client.LowballutilsDataGenerator"
+    ],
+    "client": [
+      "com.sunexmc.lowballutils.client.LowballutilsClient"
+    ],
+    "main": [
+      "com.sunexmc.lowballutils.Lowballutils"
+    ]
+  },
+  "mixins": [
+    "lowballutils.mixins.json",
+    {
+      "config": "lowballutils.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
